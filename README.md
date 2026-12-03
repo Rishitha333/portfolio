@@ -20,21 +20,24 @@ A single-page portfolio showcasing my work in **React apps**, **Figma design**, 
 
 ## Tech stack
 
-**Frontend:** React, Next.js, TypeScript, HTML, CSS
-**Data and BI:** Power BI, DAX, MySQL, MongoDB
-**Backend:** Python, Flask
-**Design:** Figma
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS
+- **Backend:** Node.js (Next.js API routes), Python, Flask
+- **Data and BI:** Power BI, DAX, MySQL, MongoDB
+- **Design:** Figma
 
 ## About this repo
 
 The site is a static page served with GitHub Pages: `index.html` holds the page and `images/` holds the project visuals. To run it locally, clone the repo and open `index.html` in a browser. No build step is needed.
 
 ```bash
-git clone https://github.com/Rishitha333/freelancer_portfolio.git
-cd freelancer_portfolio
+git clone https://github.com/Rishitha333/portfolio.git
+cd portfolio
 # open index.html in your browser
 ```
 
 ## Contact
 
-Find me on [GitHub](https://github.com/Rishitha333).
+- **Email:** galicherlarishitha@gmail.com
+- **LinkedIn:** [linkedin.com/in/rishitha-galicherla](https://www.linkedin.com/in/rishitha-galicherla/)
+- **Portfolio:** [rishitha333.github.io/portfolio](https://rishitha333.github.io/portfolio/)
+- **GitHub:** [github.com/Rishitha333](https://github.com/Rishitha333)
