@@ -2,7 +2,7 @@
 
 A single-page portfolio showcasing my work in **React apps**, **Figma design**, and **Power BI dashboards**.
 
-**Live site:** [rishitha333.github.io/freelancer_portfolio](https://rishitha333.github.io/freelancer_portfolio)
+**Live site:** [rishitha333.github.io/portfolio]( https://github.com/Rishitha333/portfolio)
 
 ## What's on the site
 
